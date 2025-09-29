@@ -1,0 +1,114 @@
+@import"https://fonts.google.com/specimen/Kumbh+Sans";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Kumbh Sans";
+    background-image: url("images/bg-pattern-top.svg");
+    background-image: url("images/bg-pattern-bottom.svg");
+    background: hsl(185, 75%, 39%);
+    padding: 10px 20px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.container {
+    max-width: 1110px;
+    margin: 0 auto;
+
+}
+
+.card {
+
+    width: 350px;
+    height: 400px;
+    border-radius: 10px;
+    background-color: white;
+    margin: 110px;
+    position: relative;
+
+}
+
+.pattern-card {
+    border-radius: 10px 10px 0 0;
+
+}
+
+.victor-image {
+    width: 90px;
+    position: absolute;
+    border-radius: 100px;
+    padding: 7px;
+    background: white;
+    left: 130px;
+    top: 95px;
+}
+
+.crest {
+    margin-top: 60px;
+}
+
+.crest h1 {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    text-align: center;
+    font-size: 1.4rem;
+    font-weight: 300;
+    gap: 36px;
+
+}
+
+.crest span {
+    color: #747070;
+}
+
+h3 {
+    font-size: .9rem;
+    color: #747070;
+    text-align: center;
+    margin-top: 10px;
+    font-weight: 150;
+
+}
+
+.followers {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    margin: 40px;
+}
+
+.followers h1 {
+    font-size: 1.3rem;
+    font-weight: 200;
+
+}
+
+.follow {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+
+.like {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+
+.photo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+
+}
